@@ -1,0 +1,28 @@
+{
+  "name": "actividad4",
+  "version": "1.0.0",
+  "description": "memoria de diseño",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nkaryoli/Borkis.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/nkaryoli/Borkis/issues"
+  },
+  "homepage": "https://github.com/nkaryoli/Borkis#readme",
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.3.5",
+    "tailwindcss": "^4.3.5"
+  }
+}
