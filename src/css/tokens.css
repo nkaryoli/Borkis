@@ -1,4 +1,14 @@
 @import "tailwindcss";
 @theme {
-  --color-mint-500: oklch(0.72 0.11 178);
+  --color-bg: #5b381d;
+  --color-bg-dark: #261100;
+  --color-text-white: #ffff;
+  --color-text-dark: #3b2514;
+  --color-text-light: #7d6651;
+  --color-accent: #e0cfb7;
+  --color-input: #DED7D2;
+
+  --font-serif: "Cormorant Garamond", Georgia, serif;
+  --font-display: "DM Serif Display", Georgia, serif;
+  --font-sans: "DM Sans", Arial, sans-serif;
 }
