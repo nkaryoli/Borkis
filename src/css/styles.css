@@ -1,5 +1,9 @@
 @import "./tokens.css";
 
+h2 {
+    font-size: 56px;
+}
+
 h4 {
     font-size: 36px;
 }
