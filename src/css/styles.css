@@ -21,3 +21,29 @@ label {
     background-repeat: no-repeat; 
     background-size: cover;
 }
+
+@media (max-width: 940px) {
+    h2 {
+        font-size: 40px;
+    }
+    h4 {
+        font-size: 32px;
+    }
+    h5 {
+        font-size: 24px;
+    }
+}
+
+@media (max-width: 640px) {
+    h2 {
+        font-size: 32px;
+    }
+
+    h4 {
+        font-size: 24px;
+    }
+
+    h5 {
+        font-size: 20px;
+    }
+}
