@@ -8,6 +8,14 @@ h4 {
     font-size: 36px;
 }
 
+h5 {
+    font-size: 24px;
+}
+
+label {
+    font-size: 16px;
+}
+
 .bg-img {
     background-position: center; 
     background-repeat: no-repeat; 
