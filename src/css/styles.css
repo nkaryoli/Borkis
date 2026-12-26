@@ -4,6 +4,10 @@ h2 {
     font-size: 56px;
 }
 
+h3 {
+    font-size: 40px;
+}
+
 h4 {
     font-size: 36px;
 }
@@ -26,6 +30,9 @@ label {
     h2 {
         font-size: 40px;
     }
+    h3 {
+        font-size: 36px;
+    }
     h4 {
         font-size: 32px;
     }
@@ -37,6 +44,10 @@ label {
 @media (max-width: 640px) {
     h2 {
         font-size: 32px;
+    }
+
+    h3 {
+        font-size: 28px;
     }
 
     h4 {
