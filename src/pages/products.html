@@ -1,11 +1,136 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Boriks — Safe and Gentle</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,300..700;1,300..700&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=DM+Serif+Display:ital@0;1&family=EB+Garamond:ital,wght@0,400..800;1,400..800&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="/src/css/output.css">
 </head>
+
 <body>
-    
+  <header id="navbar" class="w-full z-50">
+    <nav
+      class="fixed right-0 left-0 top-0 font-serif bg-linear-to-t from-text-light to-bg-dark text-text-white flex justify-between items-center h-13 px-4 sm:px-9 lg:px-16">
+      <a href="/" class="font-garamond text-2xl hover:drop-shadow-xl hover:drop-shadow-white/10">
+        Boriks
+      </a>
+
+      <ul class="sm:flex gap-8 text-sm hidden">
+        <li><a class="hover:text-text-white/80 hover:underline hover:underline-offset-4 transition-all ease-in-out"
+            href="/src/pages/shop.html">SHOP</a></li>
+        <li><a class="hover:text-text-white/80 hover:underline hover:underline-offset-4 transition-all ease-in-out"
+            href="/src/pages/contact.html">CONTACT US</a></li>
+        <li><a class="hover:text-text-white/80 hover:underline hover:underline-offset-4 transition-all ease-in-out"
+            href="/src/pages/about.html">ABOUT US</a></li>
+      </ul>
+
+      <div class="flex gap-2">
+        <a href="#" class="hidden sm:block p-1 hover:drop-shadow-xl hover:drop-shadow-white/70 hover:scale-110">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+            class="lucide lucide-user-round preview-icon">
+            <circle cx="12" cy="8" r="5" />
+            <path d="M20 21a8 8 0 0 0-16 0" />
+          </svg>
+        </a>
+        <a href="/src/pages/cart.html" class="p-1 hover:drop-shadow-xl hover:drop-shadow-white/70 hover:scale-110">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+            class="lucide lucide-shopping-cart preview-icon">
+            <path d="m2.05 2.05 1.099-.028a1 1 0 0 1 1.008.815l2.69 14.347A1 1 0 0 0 7.83 18H18" />
+            <path d="M4.563 5h16.435a1 1 0 0 1 .981 1.204l-1.026 6.226A2 2 0 0 1 18.962 14H6.25" />
+            <circle cx="18" cy="20" r="2" />
+            <circle cx="8" cy="20" r="2" />
+          </svg>
+        </a>
+        <button id="menu-toggle" type="button" aria-label="Abrir menú" aria-expanded="false"
+          class="sm:hidden p-1 hover:drop-shadow-xl hover:drop-shadow-white/70 hover:scale-110 cursor-pointer">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+            class="lucide lucide-menu preview-icon">
+            <path d="M4 5h16" />
+            <path d="M4 12h16" />
+            <path d="M4 19h16" />
+          </svg>
+        </button>
+      </div>
+    </nav>
+    <div id="mobile-menu"
+      class="hidden sm:hidden fixed right-0 left-0 top-13 text-text-white font-serif text-center border-t border-white/10 h-screen bg-bg-dark/50">
+      <div class="bg-bg flex flex-col text-sm py-9 -mt-1">
+        <a class="hover:text-text-white/80  hover:bg-linear-to-t hover:from-accent/40 hover:to-trasnparent transition-all ease-in-out py-4"
+          href="/src/pages/shop.html">SHOP</a>
+        <a class="hover:text-text-white/80  hover:bg-linear-to-t hover:from-accent/40 hover:to-trasnparent transition-all ease-in-out py-4"
+          href="/src/pages/contact.html">CONTACT US</a>
+        <a class="hover:text-text-white/80  hover:bg-linear-to-t hover:from-accent/40 hover:to-trasnparent transition-all ease-in-out border-text-light/70 py-4"
+          href="/src/pages/about.html">ABOUT US</a>
+      </div>
+    </div>
+  </header>
+  <main class="min-h-screen pt-24">Products page</main>
+  <footer class="w-full font-serif text-text-white">
+    <div class="w-full bg-linear-to-t from-accent to-bg px-6 sm:px-9 py-12 lg:p-16">
+      <div class="w-full max-w-7xl m-auto grid grid-cols-5 gap-9 sm:gap-3">
+        <div class="col-span-5 sm:col-span-3 sm:pr-9 w-full flex flex-col gap-6">
+          <a href="/" class="font-garamond text-5xl tracking-widest hover:drop-shadow-xl hover:drop-shadow-white/10">
+            BORIKS
+            <p class="font-sans text-xs tracking-[0.4em] pl-0.5 mt-1 font-extralight">SAFE AND GENTLE</p>
+          </a>
+          <div class="w-full">
+            <label class="text-lg">SUSCRIBE!</label>
+            <div class="w-full flex flex-col sm:flex-row gap-2 mt-1">
+              <input type="text" name="" id="" placeholder="Email address"
+                class="w-full sm:max-w-64 h-9 bg-text-white font-sans text-text-dark rounded-sm px-2">
+              <button class="bg-bg-dark w-full sm:w-36 h-9 rounded-sm">SIGN UP</button>
+            </div>
+          </div>
+        </div>
+
+        <nav class="col-span-2 sm:col-span-1 sm:mt-9">
+          <p class="mb-3 text-xl">EXPLORE</p>
+          <ul class="space-y-2 text-sm ">
+            <li><a class="hover:text-text-white/80 hover:underline hover:underline-offset-4 transition-all ease-in-out"
+                href="/src/pages/shop.html">SHOP</a></li>
+            <li><a class="hover:text-text-white/80 hover:underline hover:underline-offset-4 transition-all ease-in-out"
+                href="/src/pages/contact.html">CONTACT US</a></li>
+            <li><a class="hover:text-text-white/80 hover:underline hover:underline-offset-4 transition-all ease-in-out"
+                href="/src/pages/about.html">ABOUT US</a></li>
+          </ul>
+        </nav>
+
+        <div class="col-span-2 sm:col-span-1 sm:mt-9">
+          <p class="mb-1 text-xl">CONTACT</p>
+          <small>infoboriks@gmail.com</small><br />
+          <small>+346116412543</small>
+          <div class="flex gap-2 mt-2">
+            <a href="" class="hover:drop-shadow-xl hover:drop-shadow-white/60 hover:scale-105"><img
+                src="src/assets/icon-instagram.png" alt=""></a>
+            <a href="" class="hover:drop-shadow-xl hover:drop-shadow-white/60 hover:scale-105"><img
+                src="src/assets/icon-youtube.png" alt=""></a>
+            <a href="" class="hover:drop-shadow-xl hover:drop-shadow-white/60 hover:scale-105"><img
+                src="src/assets/icon-tiktok.png" alt=""></a>
+            <a href="" class="hover:drop-shadow-xl hover:drop-shadow-white/60 hover:scale-105"><img
+                src="src/assets/icon-facebook.png" alt=""></a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="bg-bg-dark p-3 sm:px-16">
+      <div class="w-full max-w-7xl m-auto flex flex-col items-center lg:flex-row lg:justify-between gap-3">
+        <small>Copyright © 2026 boriks.es - Al right reserved</small>
+        <a href="" class="hover:underline underline-offset-3"><small>Privacy Policy and Cookies</small></a>
+        <a href="" class="hover:underline underline-offset-3"><small>Read our Terms and Conditions</small></a>
+      </div>
+    </div>
+  </footer>
+  <script src="src/js/navbar.js"></script>
 </body>
+
 </html>
