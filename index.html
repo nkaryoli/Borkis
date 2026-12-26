@@ -14,14 +14,14 @@
 </head>
 
 <body class="w-full min-h-screen flex flex-col">
-  <header id="navbar" class="w-full">
+  <header id="navbar" class="w-full z-50">
     <nav
-      class="font-serif bg-linear-to-t from-text-light to-bg-dark text-text-white flex justify-between items-center h-13 px-4 sm:px-9 lg:px-16">
+      class="fixed right-0 left-0 top-0 font-serif bg-linear-to-t from-text-light to-bg-dark text-text-white flex justify-between items-center h-13 px-4 sm:px-9 lg:px-16">
       <a href="/" class="font-garamond text-2xl hover:drop-shadow-xl hover:drop-shadow-white/10">
         Boriks
       </a>
 
-      <ul class="lg:flex gap-8 text-sm hidden">
+      <ul class="sm:flex gap-8 text-sm hidden">
         <li><a class="hover:text-text-white/80 hover:underline hover:underline-offset-4 transition-all ease-in-out"
             href="index.html">SHOP</a></li>
         <li><a class="hover:text-text-white/80 hover:underline hover:underline-offset-4 transition-all ease-in-out"
@@ -31,7 +31,7 @@
       </ul>
 
       <div class="flex gap-2">
-        <a href="#" class="hidden lg:block p-1 hover:drop-shadow-xl hover:drop-shadow-white/70 hover:scale-110">
+        <a href="#" class="hidden sm:block p-1 hover:drop-shadow-xl hover:drop-shadow-white/70 hover:scale-110">
           <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
             stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
             class="lucide lucide-user-round preview-icon">
@@ -50,7 +50,7 @@
           </svg>
         </a>
         <button id="menu-toggle" type="button" aria-label="Abrir menú" aria-expanded="false"
-          class="lg:hidden p-1 hover:drop-shadow-xl hover:drop-shadow-white/70 hover:scale-110 cursor-pointer">
+          class="sm:hidden p-1 hover:drop-shadow-xl hover:drop-shadow-white/70 hover:scale-110 cursor-pointer">
           <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
             stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
             class="lucide lucide-menu preview-icon">
@@ -62,13 +62,13 @@
       </div>
     </nav>
     <div id="mobile-menu"
-      class="hidden lg:hidden bg-bg text-text-white font-serif px-6 py-2 text-center border-t border-white/10">
-      <div class="flex flex-col text-sm">
-        <a class="hover:text-text-white/80 hover:underline hover:underline-offset-4 transition-all ease-in-out bordr-b border-text-light/70 py-3"
+      class="hidden sm:hidden fixed right-0 left-0 top-13 text-text-white font-serif text-center border-t border-white/10 h-screen bg-bg-dark/50">
+      <div class="bg-bg flex flex-col text-sm py-9 -mt-1">
+        <a class="hover:text-text-white/80  hover:bg-linear-to-t hover:from-accent/40 hover:to-trasnparent transition-all ease-in-out py-4"
           href="index.html">SHOP</a>
-        <a class="hover:text-text-white/80 hover:underline hover:underline-offset-4 transition-all ease-in-out bordr-b border-text-light/70 py-3"
+        <a class="hover:text-text-white/80  hover:bg-linear-to-t hover:from-accent/40 hover:to-trasnparent transition-all ease-in-out py-4"
           href="servicios.html">CONTACT US</a>
-        <a class="hover:text-text-white/80 hover:underline hover:underline-offset-4 transition-all ease-in-out bordr-b border-text-light/70 py-3"
+        <a class="hover:text-text-white/80  hover:bg-linear-to-t hover:from-accent/40 hover:to-trasnparent transition-all ease-in-out border-text-light/70 py-4"
           href="contacto.html">ABOUT US</a>
       </div>
     </div>
@@ -106,7 +106,7 @@
         </button>
       </div>
 
-      <div class="grid grid-cols-1 sm:grid-cols-[1.3fr_1fr_1.4fr] gap-6 sm:gap-6 l:ap-9 text-s9m font-sans">
+      <div class="grid grid-cols-1 xs:grid-cols-[1.3fr_1fr_1.4fr] gap-6 sm:gap-6 l:ap-9 text-s9m font-sans">
         <div class="col-span-1 flex flex-col-reverse sm:flex-col gap-3">
           <p class="">At Boriks, we believe in a freer, more authentic, and more conscious kind of beauty.</p>
           <div class="rounded-2xl overflow-hidden w-full aspect-square sm:aspect-3/2 bg-img"
@@ -127,34 +127,40 @@
       </div>
     </section>
     <!-- ============================ Publicity section =========================================-->
-    <section class="flex flex-col gap-16 mx-auto w-full max-w-7xl px-6 sm:px-9 lg:px-16">
+    <section class="flex flex-col gap-9 md:gap-16 mx-auto w-full max-w-7xl px-6 sm:px-9 lg:px-16">
       <h2 class="font-display text-text-dark text-center">THE BEST SELLING PRODUCTS OFFERED</h2>
-      <div class="flex justify-between gap-3">
-        <button class="flex items-center justify-center gap-3 h-9 rounded-full w-32 border border-bg text-bg">
-          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
-            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
-            class="lucide lucide-arrow-left preview-icon">
-            <path d="m12 19-7-7 7-7" />
-            <path d="M19 12H5" />
-          </svg>
-          PREVIOUS
-        </button>
+      <div class="relative flex flex-col gap-3 items-center">
         <p class="text-text-light text-center max-w-80">The new Formulas Of Skincare Supercharges will garantee the
           freshness and beauty of your skin</p>
-        <button class="flex items-center justify-center gap-3 h-9 rounded-full w-32 border border-bg text-bg">
-          NEXT
-          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
-            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
-            class="lucide lucide-arrow-right preview-icon">
-            <path d="M5 12h14" />
-            <path d="m12 5 7 7-7 7" />
-          </svg>
-        </button>
+        <div class="flex justify-between w-full absolute -bottom-20">
+          <button class="flex items-center justify-center gap-3 h-9 rounded-full w-32 border border-bg text-bg">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+              stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+              class="lucide lucide-arrow-left preview-icon">
+              <path d="m12 19-7-7 7-7" />
+              <path d="M19 12H5" />
+            </svg>
+            PREVIOUS
+          </button>
+          <button class="flex items-center justify-center gap-3 h-9 rounded-full w-32 border border-bg text-bg">
+            NEXT
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+              stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+              class="lucide lucide-arrow-right preview-icon">
+              <path d="M5 12h14" />
+              <path d="m12 5 7 7-7 7" />
+            </svg>
+          </button>
+        </div>
       </div>
-      <div class="flex justify-center items-center gap-3">
-        <div class="transform -rotate-12"><img src="src/assets/home-publicity-left.png" alt=""></div>
-        <div><img src="src/assets/home-publicity-center.png" alt=""></div>
-        <div class="transform rotate-12"><img src="src/assets/home-publicity-right.png" alt=""></div>
+      <div class="relative flex justify-center items-center gap-3">
+        <div class="absolute md:relative -bottom-2 sm:bottom-0 w-32 xs:w-36 md:w-auto max-w-64 left-4 transform -rotate-12">
+          <img src="src/assets/home-publicity-left.png" alt="">
+        </div>
+        <div class="max-w-2xl p-16 md:p-6"><img src="src/assets/home-publicity-center.png" alt=""></div>
+        <div class="absolute md:relative -bottom-2 sm:bottom-0 w-32 xs:w-36 md:w-auto max-w-64 right-4 transform rotate-12">
+          <img src="src/assets/home-publicity-right.png" alt="">
+        </div>
       </div>
     </section>
     <!-- ============================ Suscribe section =========================================-->
@@ -171,7 +177,7 @@
     <!-- ======================== Contact section =========================================-->
     <section class="w-full grid grid-cols-1 md:grid-cols-2 gap-9 lg:gap-16 xl:gap-24 items-center mx-auto max-w-7xl px-6 sm:px-9 lg:px-16">
       <div class="h-96 sn:h-135 m-auto md:block w-full md:h-full bg-img rounded-tr-[30%] rounded-tl-[370px] rounded-bl-[38%] rounded-br-[400px]" style="background-image: url('src/assets/home-contact.png');"></div>
-      
+
       <div class="flex flex-col gap-6">
         <h4 class="font-serif italic text-text-light">Have any questions?</h4>
         <h2 class="font-display text-text-dark text-center">CONTACT US!</h2>
@@ -182,21 +188,21 @@
         <form class="flex flex-col gap-3 border border-input text-text-light px-9 py-6 rounded-md">
           <div class="flex flex-col gap-1 font-sans">
             <label class="">Name:</label>
-            <input class="border border-input rounded-sm h-9" type="text" name="" id="" placeholder="">     
+            <input class="border border-input rounded-sm h-9" type="text" name="" id="" placeholder="">
           </div>
           <div class="flex flex-col gap-1 font-sans">
             <label class="">Email address:</label>
-            <input class="border border-input rounded-sm h-9" type="text" name="" id="" placeholder="">     
+            <input class="border border-input rounded-sm h-9" type="text" name="" id="" placeholder="">
           </div>
 
           <div class="flex flex-col gap-1 font-sans">
             <label class="">Subject:</label>
-            <input class="border border-input rounded-sm h-9" type="text" name="" id="" placeholder="">     
+            <input class="border border-input rounded-sm h-9" type="text" name="" id="" placeholder="">
           </div>
 
           <div class="flex flex-col gap-1 font-sans">
             <label class="">Message</label>
-            <textarea class="border border-input rounded-sm" name="" id="" rows="4"></textarea>    
+            <textarea class="border border-input rounded-sm" name="" id="" rows="4"></textarea>
           </div>
         </form>
       </div>
