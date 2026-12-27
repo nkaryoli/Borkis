@@ -23,13 +23,15 @@ function displayProducts() {
   if (!productsDiv) return;
   productsDiv.innerHTML = products.map((product) => `
     <article class="">
-      <div class="relative bg-accent/30 p-4 rounded-xs">
-      <div class="bg-no-repeat bg-cover aspect-19/20 cursor-pointer rounded-xs" style="background-image: url('${product.path}');">
-        <button class="absolute grid items-center justify-center cursor-pointer top-2 right-2 w-7 h-7 bg-white/85 rounded-full text-text-dark transition-allduration-300 hover:bg-white hover:text-text-light hover:shadow-lg shadow-accent" type="button">
-          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-heart preview-icon"><path d="M2 9.5a5.5 5.5 0 0 1 9.591-3.676.56.56 0 0 0 .818 0A5.49 5.49 0 0 1 22 9.5c0 2.29-1.5 4-3 5.5l-5.492 5.313a2 2 0 0 1-3 .019L5 15c-1.5-1.5-3-3.2-3-5.5"/></svg>
+      <div class="relative rounded-xs group overflow-hidden">
+      <div class="bg-no-repeat bg-cover aspect-3/4 cursor-pointer rounded-xs">
+        <img src="${product.path}" alt="${product.name}" class="w-full h-full object-cover transition-all duration-300 group-hover:scale-105">
+        <div class="absolute inset-0 group-hover:bg-text-dark/20"></div>
+        <button class="absolute grid items-center justify-center cursor-pointer top-2 right-2 w-6 h-6 bg-white/85 rounded-full text-text-dark transition-all duration-300 hover:bg-white hover:text-text-light hover:shadow-lg shadow-accent" type="button">
+          <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-heart preview-icon"><path d="M2 9.5a5.5 5.5 0 0 1 9.591-3.676.56.56 0 0 0 .818 0A5.49 5.49 0 0 1 22 9.5c0 2.29-1.5 4-3 5.5l-5.492 5.313a2 2 0 0 1-3 .019L5 15c-1.5-1.5-3-3.2-3-5.5"/></svg>
         </button>
-        <button class="absolute grid items-center justify-center cursor-pointer right-2 bottom-2 w-7 h-7 bg-white rounded-xs text-text-dark transition-allduration-300 hover:text-text-light hover:shadow-lg shadow-accent" type="button">
-          <svg xmlns="http://www.w3.org/2000/svg" width1624" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-plus preview-icon"><path d="M5 12h14"/><path d="M12 5v14"/></svg>
+        <button class="absolute grid items-center justify-center cursor-pointer right-2 bottom-2 w-6 h-6 bg-white rounded-xs text-text-dark transition-allduration-300 hover:text-text-light hover:shadow-lg shadow-accent" type="button">
+          <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-plus preview-icon"><path d="M5 12h14"/><path d="M12 5v14"/></svg>
         </button>
       </div>
       </div>
